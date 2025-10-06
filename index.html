@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <br><br>
+  <h1 id="MainHeading">Weather Forecast</h1>
+  <br>
+  <p id="DiscoverCity">Discover the weather in your city</p>
+  <div id="searchcity">
+    <input type="text" id="SearchFiled"> 
+    <i class="fa-solid fa-xmark fa-2x icon" id="clear"></i>
+    <p id="verticalLine">|</p>
+    <i class="fa-solid fa-magnifying-glass fa-2x icon" id="search"></i>
+  </div>
+  <div id="detaials">
+    <br><br>
+    <div id="CityName">
+      <i class="fa-solid fa-location-dot fa-2x"></i>
+      <p id="city">Mandasa</p>
+    </div>
+    
+    <br><br><br>
+    <span id="wheather"><i class="fas fa-sun fa-3x"></i></span>
+      
+    <br><br>
+    <p id="temp"><span id="temparature">0</span>&deg;C</p>
+    <br><br><br>
+    <div id="HumiditySpeed">
+      <div>
+        <div class="humWind">
+          <i class="fa-solid fa-droplet"></i>
+          <p>Humidity</p>
+        </div>
+      <br>
+      <p><span id="HumidityPer">0</span>%</p>
+    </div>
+    <div>
+      <div class="humWind">
+        <i class="fas fa-wind"></i>
+        <p>Wind Speed</p>
+      </div>
+      <br>
+      <p><span id="WindSpeed">0</span> Km/h</p>
+    </div>
+    </div>
+  </div>
+  <script src="./index.js"></script>
+</body>
+</html>

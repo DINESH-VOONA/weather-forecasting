@@ -1,0 +1,78 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  font-family: sans-serif;
+}
+body{
+   background:linear-gradient(90deg,rgb(110, 172, 255),rgb(249, 208, 237)) ; 
+}
+#MainHeading{
+  text-align: center;
+}
+#DiscoverCity{
+  text-align: center;
+}
+
+#searchcity{
+  display: flex;
+  gap: 1%;
+  border: 0.1rem solid black;
+  border-radius: 3rem;
+  width: 27%;
+  margin-top: 2%;
+  margin-left: 36%;
+  background-color: white;
+}
+#SearchFiled{
+  outline: none;
+  border: none;
+  border-radius: 8rem;
+  width: 80%;
+  height: 5vh;
+  /* border: 0.1rem solid black; */
+  padding-left: 4%;
+  font-size: 1.3rem;
+  margin-top: 0.2%;
+  margin-left: 0.5%;
+}
+#verticalLine{
+  font-size: 2.3rem;
+  padding-right: 2.5%;
+  margin-top: -1.5%;
+}
+.icon{
+  margin-top: 0.5%;
+  padding-right: 2.5%;
+}
+#detaials{
+  margin-top: 10px;
+  background-color:rgb(230, 193, 210) ;
+}
+#detaials{
+  border: 0.1rem solid black;
+  margin-top: 2%;
+  width: 27%;
+  height: 25rem;
+  margin-left: 36%;
+  border-radius: 1rem;
+  text-align: center;
+}
+#CityName{
+  display: flex;
+  justify-content: center;
+  gap: 0.1rem;
+}
+#city{
+  font-size: 2rem;
+}
+#temp{
+  font-size: 3rem;
+}
+#HumiditySpeed{
+  display: flex;
+  justify-content: space-around;
+}
+.humWind{
+  display: flex;
+  gap: 0.3rem;
+}
